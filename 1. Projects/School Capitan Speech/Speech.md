@@ -1,0 +1,1 @@
+hello and Good morning to my peers, friends, soon to be highschoolers and last but certainly not least the staff and teachers of Guyra Central school 
